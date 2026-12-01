@@ -51,6 +51,7 @@
 | [Kimi](https://kimi.moonshot.cn) | 月之暗面，超长文档分析 | 免费 | 长文本与资料整理效率高 |
 | [豆包](https://www.doubao.com) | 字节跳动出品 | 免费 | 中文理解好，功能全面 |
 | [通义千问](https://tongyi.aliyun.com) | 阿里云大模型 | 免费 / 企业版付费 | 阿里生态联动，文档处理强 |
+| [没猫饼 Meimaobing](https://meimaobing.ai) | 统一对话与 API 聚合网关，单密钥接入 GPT、Claude、Gemini 等 31+ 模型 | 充值按量 / 注册送试用额度 | 一个 Key 直连 Claude Code、Codex、Cursor，原生兼容 Anthropic 接口 |
 
 ## ✍️ 写作与内容
 
