@@ -27,15 +27,15 @@
 
 ---
 
-## 🔥 最新收录（2026-11-30）
+## 🔥 最新收录（2026-12-02）
 
 | 项目 | 说明 | 今日新增 Star |
 |------|------|---------------|
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 85 个红队技能，681 份披露报告拆成可执行模式 | +1,514 |
-| [obra/superpowers](https://github.com/obra/superpowers) | 编码 agent 的开发方法论，十几家客户端都能装 | +910 |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 网页转 Markdown 的抓取基建，550+ 数据源 | +796 |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 按 upvote、点赞与 Polymarket 赔率排序的话题调研 | +768 |
-| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 开源版 OpusClip，6 种直播回放源加 MCP server | +737 |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 85 个红队技能，681 份披露报告拆成可执行模式 | +1,593 |
+| [obra/superpowers](https://github.com/obra/superpowers) | 编码 agent 的开发方法论，十几家客户端都能装 | +975 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 网页转 Markdown 的抓取基建，550+ 数据源 | +842 |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 52 种图型，单文件 HTML+SVG，跟随品牌配色 | +807 |
+| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 开源版 OpusClip，6 种直播回放源加 MCP server | +793 |
 
 ---
 
@@ -159,7 +159,7 @@
 - **精选工具**: 69 款 + 最新趋势 5 个（本页）
 - **网页收录**: 204 个（含 147 个 GitHub 热门项目）
 - **覆盖分类**: 16 大类
-- **数据更新**: 2026-11-30
+- **数据更新**: 2026-12-02
 
 ## 🤝 贡献指南
 
