@@ -3,7 +3,7 @@
 > 猿来AI 精选 · 好用的亲自用过 · 热门项目持续追踪
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--10--19-orange)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--30-orange)
 
 **一只想让人人秒懂AI的猿，帮你筛选真正好用的 AI 工具。**
 
@@ -74,6 +74,7 @@
 | [Leonardo.ai](https://leonardo.ai) | 游戏资产生成 | 免费 / Pro $12/月 | 游戏素材+模型训练 |
 | [Flux](https://blackforestlabs.ai) | Black Forest Labs 图像生成模型 | 免费 / Pro 付费 | 速度最快的生成模型之一 |
 | [即梦](https://jimeng.jianying.com) | 字节跳动 AI 绘图 | 免费 | 中文友好，质量不错 |
+| [Nor Canvas](https://norcanvas.com/) | 托管的 AI 无限画布，可在同一画布上生成并组合图片、文本和短视频 | 预付积分，不自动续费 | 适合不想自备模型 Key、想在一块画布上组合图文和短视频的创作者 |
 
 ## 🎬 视频制作
 
