@@ -27,15 +27,15 @@
 
 ---
 
-## 🔥 最新收录（2026-12-06）
+## 🔥 最新收录（2026-12-10）
 
 | 项目 | 说明 | 今日新增 Star |
 |------|------|---------------|
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 134 个品牌的 DESIGN.md，拷进项目让 agent 照着做 | +1,600 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 真实工程里用出来的技能包，插件方式安装 | +1,125 |
-| [thesysdev/openui](https://github.com/thesysdev/openui) | 生成式 UI 开放标准，比 JSON 省 67% token | +964 |
-| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 一键在本地装大模型，四类硬件全支持 | +804 |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 本地版 ElevenLabs，646 语言语音克隆与配音 | +756 |
+| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 会学习的 agent 记忆层，不是回放历史 | +2,236 |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 把 MoE 摊到显存/内存/SSD，日常电脑跑大模型 | +1,750 |
+| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | 中文 AI 副业赚钱案例合集 | +1,193 |
+| [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | 本地 AI 全家桶：聊天/画图/视频/编码一个应用 | +1,094 |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 自主红队 agent，自己规划攻击链并留证据 | +910 |
 
 ---
 
@@ -157,9 +157,9 @@
 ## 📊 数据统计
 
 - **精选工具**: 69 款 + 最新趋势 5 个（本页）
-- **网页收录**: 213 个（含 156 个 GitHub 热门项目）
+- **网页收录**: 222 个（含 165 个 GitHub 热门项目）
 - **覆盖分类**: 16 大类
-- **数据更新**: 2026-12-06
+- **数据更新**: 2026-12-10
 
 ## 🤝 贡献指南
 
