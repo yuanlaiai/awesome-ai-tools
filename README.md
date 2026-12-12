@@ -27,15 +27,15 @@
 
 ---
 
-## 🔥 最新收录（2026-12-10）
+## 🔥 最新收录（2026-12-12）
 
 | 项目 | 说明 | 今日新增 Star |
 |------|------|---------------|
-| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 会学习的 agent 记忆层，不是回放历史 | +2,236 |
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 把 MoE 摊到显存/内存/SSD，日常电脑跑大模型 | +1,750 |
-| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | 中文 AI 副业赚钱案例合集 | +1,193 |
-| [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | 本地 AI 全家桶：聊天/画图/视频/编码一个应用 | +1,094 |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 自主红队 agent，自己规划攻击链并留证据 | +910 |
+| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 让 AI 在微信/QQ/Discord 里干活，工作流可视化 | +1,556 |
+| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | 中文 AI 副业赚钱案例合集 | +1,312 |
+| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 会学习的 agent 记忆层，不是回放历史 | +1,279 |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 让 agent 像最懒的资深开发：少写代码不省校验 | +643 |
+| [usemoss/moss](https://github.com/usemoss/moss) | 检索与模型同机房的托管推理 API（闭源服务） | +547 |
 
 ---
 
@@ -157,9 +157,9 @@
 ## 📊 数据统计
 
 - **精选工具**: 69 款 + 最新趋势 5 个（本页）
-- **网页收录**: 222 个（含 165 个 GitHub 热门项目）
+- **网页收录**: 229 个（含 172 个 GitHub 热门项目）
 - **覆盖分类**: 16 大类
-- **数据更新**: 2026-12-10
+- **数据更新**: 2026-12-12
 
 ## 🤝 贡献指南
 
