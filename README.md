@@ -27,15 +27,15 @@
 
 ---
 
-## 🔥 最新收录（2026-12-13）
+## 🔥 最新收录（2026-12-19）
 
 | 项目 | 说明 | 今日新增 Star |
 |------|------|---------------|
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Cloudflare 官方安全审计技能，报告带攻击路径与独立复核 | +1,416 |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 让 agent 像最懒的资深开发：代码少一半、测试反而更多 | +1,109 |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 自托管自主渗透测试，每条结论绑可复现的请求响应 | +1,090 |
-| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 会学习的 agent 记忆层，LongMemEval 有第三方复现 | +1,058 |
-| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 让 AI 在微信/QQ/Discord 里干活，工作流可视化 | +927 |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 给 coding agent 的动效设计技能：brief 进，成片与源码出 | +1,319 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Matt Pocock 的工程技能包，核心是 /grill-me 先对齐再动手 | +1,170 |
+| [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | MCP 渗透测试平台：150+ 安全工具、12+ 自主 agent | +654 |
+| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 本地优先的开源会议记事本：不派 bot、SQLite 落盘 | +598 |
+| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Google 官方 Gemini API 技能库 | +464 |
 
 ---
 
@@ -157,9 +157,9 @@
 ## 📊 数据统计
 
 - **精选工具**: 69 款 + 最新趋势 5 个（本页）
-- **网页收录**: 233 个（含 176 个 GitHub 热门项目）
+- **网页收录**: 243 个（含 186 个 GitHub 热门项目）
 - **覆盖分类**: 16 大类
-- **数据更新**: 2026-12-13
+- **数据更新**: 2026-12-19
 
 ## 🤝 贡献指南
 

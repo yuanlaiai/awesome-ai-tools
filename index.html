@@ -297,6 +297,7 @@ var toolsData = {
     {name:"github/spec-kit", url:"https://github.com/github/spec-kit", desc:"规格驱动开发：先写规格再让 agent 实现", price:"+210 5次上榜", priceClass:"price-free", reason:"sdd"}
   ],
   "📊 办公与效率": [
+    {name:"fastrepl/anarlog", url:"https://github.com/fastrepl/anarlog", desc:"本地优先的开源会议记事本：不派 bot、SQLite 落盘", price:"+598 首次上榜", priceClass:"price-free", reason:"meeting-notes"},
     {name:"Gamma", url:"https://gamma.app", desc:"AI 生成演示文稿", price:"免费 / Pro $10/月", priceClass:"price-free-paid", reason:"PPT/文档/网页一键生成"},
     {name:"Napkin", url:"https://napkin.ai", desc:"AI 图表生成", price:"免费 / Pro 付费", priceClass:"price-free-paid", reason:"文字转信息图，极简好用"},
     {name:"Perplexity", url:"https://www.perplexity.ai", desc:"AI 搜索引擎", price:"免费 / Pro $20/月", priceClass:"price-free-paid", reason:"带引用来源的深度搜索"},
@@ -320,12 +321,13 @@ var toolsData = {
     {name:"Hugging Face Spaces", url:"https://huggingface.co/spaces", desc:"AI 应用托管", price:"免费 / Pro 付费", priceClass:"price-free-paid", reason:"一键部署 AI Demo"},
     {name:"Prompt Engineering Guide", url:"https://www.promptingguide.ai", desc:"提示词工程指南", price:"免费", priceClass:"price-free", reason:"最全面的提示词教程"},
     {name:"Learn Prompting", url:"https://learnprompting.org", desc:"提示词学习平台", price:"免费 / Pro 付费", priceClass:"price-free-paid", reason:"互动式学习体验好"},
-    {name:"Shubhamsaboo/awesome-llm-apps", url:"https://github.com/Shubhamsaboo/awesome-llm-apps", desc:"100+ 真正能跑的 AI Agent & RAG 应用", price:"+1,278 3次上榜", priceClass:"price-free", reason:"llm-apps"},
+    {name:"Shubhamsaboo/awesome-llm-apps", url:"https://github.com/Shubhamsaboo/awesome-llm-apps", desc:"100+ 真正能跑的 AI Agent & RAG 应用", price:"+126 4次上榜", priceClass:"price-free", reason:"llm-apps"},
     {name:"bojieli/ai-agent-book", url:"https://github.com/bojieli/ai-agent-book", desc:"《深入理解 AI Agent》开源全书", price:"+4,624 首次上榜", priceClass:"price-free", reason:"ai-agent"},
 
     {name:"jingyaogong/minimind", url:"https://github.com/jingyaogong/minimind", desc:"3 块钱 2 小时从零训出 64M 小模型", price:"+512 9次上榜", priceClass:"price-free", reason:"llm-training"}
   ],
   "👁️ 计算机视觉": [
+    {name:"google/GNM", url:"https://github.com/google/GNM", desc:"Google 开源 3D 统计人头模型与感知栈", price:"+329 首次上榜", priceClass:"price-free", reason:"3d-model"},
     {name:"roboflow/supervision", url:"https://github.com/roboflow/supervision", desc:"可复用的 CV 工具库", price:"+735 2次上榜", priceClass:"price-free", reason:"computer-vision"}
   ],
   "💼 求职": [
@@ -340,6 +342,10 @@ var toolsData = {
     {name:"opendatalab/MinerU", url:"https://github.com/opendatalab/MinerU", desc:"PDF/Office 转 LLM 数据管道", price:"+749 首次上榜", priceClass:"price-free", reason:"document-processing"}
   ],
   "📦 其他工具": [
+    {name:"commaai/openpilot", url:"https://github.com/commaai/openpilot", desc:"开源驾驶辅助系统，支持 325+ 车型", price:"+383 首次上榜", priceClass:"price-free", reason:"autonomous-driving"},
+    {name:"NVIDIA/physicsnemo", url:"https://github.com/NVIDIA/physicsnemo", desc:"NVIDIA 物理 AI 框架，PyTorch 原生 + 跨卡域并行", price:"+305 首次上榜", priceClass:"price-free", reason:"physics-ml"},
+    {name:"CloakHQ/CloakBrowser", url:"https://github.com/CloakHQ/CloakBrowser", desc:"源码级补丁的隐身 Chromium，Playwright 换 import 即用", price:"+165 首次上榜", priceClass:"price-free", reason:"browser-automation"},
+    {name:"antirez/ds4", url:"https://github.com/antirez/ds4", desc:"antirez 的专用本地推理引擎（DeepSeek/GLM/Qwen）", price:"+75 首次上榜", priceClass:"price-free", reason:"inference"},
     {name:"weave-os/router", url:"https://github.com/weave-os/router", desc:"按难度给每个请求选模型，HMM 分类 50ms 内出结果", price:"+293 首次上榜", priceClass:"price-free", reason:"llm-router"},
     {name:"usemoss/moss", url:"https://github.com/usemoss/moss", desc:"检索与模型同机房的托管推理 API（闭源服务）", price:"+547 首次上榜", priceClass:"price-free", reason:"low-latency"},
     {name:"google-research/harness2", url:"https://github.com/google-research/harness2", desc:"Google 递归 harness：不动权重，让 agent 改自己的脚手架", price:"+187 首次上榜", priceClass:"price-free", reason:"harness"},
@@ -361,11 +367,11 @@ var toolsData = {
     {name:"EveryInc/compound-engineering-plugin", url:"https://github.com/EveryInc/compound-engineering-plugin", desc:"Compound Engineering 官方插件", price:"+353 首次上榜", priceClass:"price-free", reason:"compound-engineering"},
     {name:"cursor/plugins", url:"https://github.com/cursor/plugins", desc:"Cursor 官方插件规范", price:"+274 8次上榜", priceClass:"price-free", reason:"cursor"},
     {name:"galilai-group/stable-worldmodel", url:"https://github.com/galilai-group/stable-worldmodel", desc:"世界模型研究平台", price:"+362 首次上榜", priceClass:"price-free", reason:"world-model"},
-    {name:"p-e-w/heretic", url:"https://github.com/p-e-w/heretic", desc:"大语言模型去审查工具", price:"+520 9次上榜", priceClass:"price-free", reason:"llm-safety"},
+    {name:"p-e-w/heretic", url:"https://github.com/p-e-w/heretic", desc:"大语言模型去审查工具", price:"+218 10次上榜", priceClass:"price-free", reason:"llm-safety"},
     {name:"twentyhq/twenty", url:"https://github.com/twentyhq/twenty", desc:"AI-Native 开源 CRM", price:"+520 2次上榜", priceClass:"price-free", reason:"crm"},
     {name:"thedotmack/claude-mem", url:"https://github.com/thedotmack/claude-mem", desc:"AI Agent 的持久记忆系统", price:"+319 首次上榜", priceClass:"price-free", reason:"agent-memory"},
     {name:"anthropics/knowledge-work-plugins", url:"https://github.com/anthropics/knowledge-work-plugins", desc:"Anthropic 官方知识工作者插件集", price:"+1,698 2次上榜", priceClass:"price-free", reason:"anthropic-official"},
-    {name:"rohitg00/ai-engineering-from-scratch", url:"https://github.com/rohitg00/ai-engineering-from-scratch", desc:"AI 工程从零到一", price:"+155 7次上榜", priceClass:"price-free", reason:"ai-engineering"},
+    {name:"rohitg00/ai-engineering-from-scratch", url:"https://github.com/rohitg00/ai-engineering-from-scratch", desc:"AI 工程从零到一", price:"+110 8次上榜", priceClass:"price-free", reason:"ai-engineering"},
     {name:"colbymchenry/codegraph", url:"https://github.com/colbymchenry/codegraph", desc:"预索引的代码知识图谱", price:"+3,171 3次上榜", priceClass:"price-free", reason:"code-knowledge-graph"},
     {name:"Alishahryar1/free-claude-code", url:"https://github.com/Alishahryar1/free-claude-code", desc:"免费 Claude Code 终端/VSCode/Discord 三合一", price:"+397 4次上榜", priceClass:"price-free", reason:"free-tier"},
     {name:"multica-ai/multica", url:"https://github.com/multica-ai/multica", desc:"开源托管 Agent 平台", price:"+584 首次上榜", priceClass:"price-free", reason:"managed-agents"},
@@ -431,6 +437,8 @@ var toolsData = {
     {name:"CopilotKit/CopilotKit", url:"https://github.com/CopilotKit/CopilotKit", desc:"Agent UI 前端框架", price:"+631 2次上榜", priceClass:"price-free", reason:"agent-ui"}
   ],
   "🤖 AI Agent": [
+    {name:"0x4m4/hexstrike-ai", url:"https://github.com/0x4m4/hexstrike-ai", desc:"MCP 渗透测试平台：150+ 安全工具、12+ 自主 agent", price:"+654 首次上榜", priceClass:"price-free", reason:"security"},
+    {name:"ahujasid/mcp-for-blender", url:"https://github.com/ahujasid/mcp-for-blender", desc:"Blender MCP 插件：让 LLM 建模、调材质、渲染", price:"+197 2次上榜", priceClass:"price-free", reason:"mcp"},
     {name:"BaaRai/ARTEX", url:"https://github.com/BaaRai/ARTEX", desc:"自托管自主渗透测试：规划器拆目标、worker 跑真工具、每条结论绑可复现的请求响应", price:"+1,090 首次上榜", priceClass:"price-free", reason:"pentest"},
     {name:"CopilotKit/OpenBot", url:"https://github.com/CopilotKit/OpenBot", desc:"CopilotKit 的自托管 AI 同事工作台，桌面/手机/K8s 三套发行", price:"+229 首次上榜", priceClass:"price-free", reason:"ai-coworker"},
     {name:"MervinPraison/PraisonAI", url:"https://github.com/MervinPraison/PraisonAI", desc:"agents/bot/code/mcp/train 五件套，可完全离线跑", price:"+203 首次上榜", priceClass:"price-free", reason:"agent-framework"},
@@ -467,6 +475,8 @@ var toolsData = {
     {name:"agentscope-ai/agentscope", url:"https://github.com/agentscope-ai/agentscope", desc:"生产级多 Agent 框架：TeamPipeline 加 ModelRouter，文本语音共享会话", price:"+70 首次上榜", priceClass:"price-free", reason:"agent-framework"},
   ],
   "🧩 Agent Skills": [
+    {name:"Leonxlnx/cinetic", url:"https://github.com/Leonxlnx/cinetic", desc:"给 coding agent 的动效设计技能：brief 进，成片与源码出", price:"+1,319 首次上榜", priceClass:"price-free", reason:"motion-design"},
+    {name:"google-gemini/gemini-skills", url:"https://github.com/google-gemini/gemini-skills", desc:"Google 官方 Gemini API 技能库", price:"+464 首次上榜", priceClass:"price-free", reason:"agent-skills"},
     {name:"DietrichGebert/ponytail", url:"https://github.com/DietrichGebert/ponytail", desc:"让 agent 像最懒的资深开发：少写代码但不省校验", price:"+1,109 3次上榜", priceClass:"price-free", reason:"minimalism"},
     {name:"cloudflare/security-audit-skill", url:"https://github.com/cloudflare/security-audit-skill", desc:"Cloudflare 官方安全审计技能，六阶段多 agent 复现漏洞", price:"+1,416 9次上榜", priceClass:"price-free", reason:"security-audit"},
     {name:"forcedotcom/sf-skills", url:"https://github.com/forcedotcom/sf-skills", desc:"Salesforce 官方技能：Apex、SOQL、LWC、权限集", price:"+213 首次上榜", priceClass:"price-free", reason:"salesforce"},
@@ -484,7 +494,7 @@ var toolsData = {
     {name:"Imbad0202/academic-research-skills", url:"https://github.com/Imbad0202/academic-research-skills", desc:"Academic Research Skills for Claude Code", price:"+171 7次上榜", priceClass:"price-free", reason:"academic-research"},
     {name:"tech-leads-club/agent-skills", url:"https://github.com/tech-leads-club/agent-skills", desc:"安全验证的 agent 技能注册中心", price:"+1,244 首次上榜", priceClass:"price-free", reason:"skill-registry"},
     {name:"K-Dense-AI/scientific-agent-skills", url:"https://github.com/K-Dense-AI/scientific-agent-skills", desc:"135 个科学研究级 Agent 技能", price:"+762 首次上榜", priceClass:"price-free", reason:"scientific-agent"},
-    {name:"mattpocock/skills", url:"https://github.com/mattpocock/skills", desc:"Skills for Real Engineers", price:"+1,125 15次上榜", priceClass:"price-free", reason:"agent-skills"},
+    {name:"mattpocock/skills", url:"https://github.com/mattpocock/skills", desc:"Skills for Real Engineers", price:"+1,170 16次上榜", priceClass:"price-free", reason:"agent-skills"},
     {name:"alibaba/page-agent", url:"https://github.com/alibaba/page-agent", desc:"用自然语言控制网页的浏览器 Agent", price:"+1,110 首次上榜", priceClass:"price-free", reason:"browser-agent"},
     {name:"ogulcancelik/herdr", url:"https://github.com/ogulcancelik/herdr", desc:"终端 AI Agent 多路复用器", price:"+706 首次上榜", priceClass:"price-free", reason:"agent-multiplexer"},
     {name:"Graphify-Labs/graphify", url:"https://github.com/Graphify-Labs/graphify", desc:"文件夹→可查询知识图谱", price:"+464 7次上榜", priceClass:"price-free", reason:"knowledge-graph"},
