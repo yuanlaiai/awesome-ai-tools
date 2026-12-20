@@ -3,7 +3,7 @@
 > 猿来AI 精选 · 好用的亲自用过 · 热门项目持续追踪
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--10--19-orange)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--21-orange)
 
 **一只想让人人秒懂AI的猿，帮你筛选真正好用的 AI 工具。**
 
@@ -151,6 +151,7 @@
 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | CI 排障 Agent | 免费开源 | 读失败日志、追根因、给补丁 |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | 推理部署工具包 | 免费开源 | CPU/核显/NPU 都能跑 |
 | [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) | 让 agent 操作手机 | 免费开源 | iPhone 镜像 OCR / 安卓 adb |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | 开源自托管 AI API 网关 / Token 中转站系统，Go + React，MIT 协议 | 免费开源 | OpenAI 与 Anthropic 兼容，支持多上游密钥池、故障转移和预付计费 |
 
 ---
 
@@ -159,7 +160,7 @@
 - **精选工具**: 69 款 + 最新趋势 5 个（本页）
 - **网页收录**: 243 个（含 186 个 GitHub 热门项目）
 - **覆盖分类**: 16 大类
-- **数据更新**: 2026-12-19
+- **数据更新**: 2026-12-21
 
 ## 🤝 贡献指南
 
