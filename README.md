@@ -113,6 +113,7 @@
 | [Cursor](https://cursor.com) | 老牌 AI IDE，图形化工作流 | 免费 / Pro $20/月 | 适合习惯 IDE 界面的用户，非首选 |
 | [通义灵码](https://tongyi.aliyun.com/lingma) | 阿里 AI 编程助手 | 免费 | 中文友好，国产优秀 |
 | [github/spec-kit](https://github.com/github/spec-kit) | 规格驱动开发工具包 | 免费开源 | 先写规格，再让 agent 实现 |
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | AI Agent 预付消费 MCP 与 OpenAPI 3.0.3（虚拟 Visa/MC 卡、150+ 国家 eSIM、礼品卡与 KYT，零提现端点） | 文档 MCP 免费 / 按需预付 | MIT 开源，免密钥文档 MCP + Ed25519 安全消费隔离 |
 
 ## 📊 办公与效率
 
