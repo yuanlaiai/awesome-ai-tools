@@ -124,6 +124,7 @@
 | [NotebookLM](https://notebooklm.google.com) | Google AI 笔记本 | 免费 | 文档分析+播客生成 |
 | [Manus](https://manus.im) | 通用 AI Agent，自动完成研究与办公任务 | 免费额度 / Pro 付费 | 端到端任务执行，少人工接管 |
 | [Otter.ai](https://otter.ai) | AI 会议记录 | 免费 / Pro $17/月 | 实时转录，自动笔记 |
+| [ReMynd](https://remyndai.com) | macOS 本地电脑记忆应用，支持本地音频转录，面向你和你的 AI agents，免费版支持 MCP | 免费版 / Freemium | 默认存储在你的电脑上 |
 | [讯飞听见](https://www.iflyrec.com) | 语音转文字 | 免费额度 / 按量付费 | 中文语音识别最强 |
 
 ## 🧠 AI 学习
