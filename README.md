@@ -3,7 +3,7 @@
 > 猿来AI 精选 · 好用的亲自用过 · 热门项目持续追踪
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--10--19-orange)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--22-orange)
 
 **一只想让人人秒懂AI的猿，帮你筛选真正好用的 AI 工具。**
 
@@ -27,15 +27,15 @@
 
 ---
 
-## 🔥 最新收录（2026-12-19）
+## 🔥 最新收录（2026-12-22）
 
 | 项目 | 说明 | 今日新增 Star |
 |------|------|---------------|
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 给 coding agent 的动效设计技能：brief 进，成片与源码出 | +1,319 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Matt Pocock 的工程技能包，核心是 /grill-me 先对齐再动手 | +1,170 |
-| [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | MCP 渗透测试平台：150+ 安全工具、12+ 自主 agent | +654 |
-| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 本地优先的开源会议记事本：不派 bot、SQLite 落盘 | +598 |
-| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Google 官方 Gemini API 技能库 | +464 |
+| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA 桌面 agent 实验工具包：隔离 VM + 沙箱，动作与审批留档 | +3,282 |
+| [google/GNM](https://github.com/google/GNM) | Google 参数化 3D 人体模型生态，Body 预览刚放出 | +2,300 |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 给 coding agent 的动效设计技能 v3：成片与可改源码 | +1,932 |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 本地 AI 语音工作台：646 种语言的克隆、配音与转写 | +1,582 |
+| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | 本地 AI 安全扫描器：独立 agent 复现并给 PoC | +1,088 |
 
 ---
 
@@ -157,9 +157,9 @@
 ## 📊 数据统计
 
 - **精选工具**: 69 款 + 最新趋势 5 个（本页）
-- **网页收录**: 243 个（含 186 个 GitHub 热门项目）
+- **网页收录**: 249 个（含 192 个 GitHub 热门项目）
 - **覆盖分类**: 16 大类
-- **数据更新**: 2026-12-19
+- **数据更新**: 2026-12-22
 
 ## 🤝 贡献指南
 
