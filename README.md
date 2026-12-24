@@ -62,6 +62,7 @@
 | [Jasper](https://www.jasper.ai) | 营销文案生成 | Creator $49/月 | 品牌声音一致性好 |
 | [通义千问·文档](https://tongyi.aliyun.com) | 阿里云文档智能 | 免费额度 / 按量付费 | PDF/Word 分析总结 |
 | [秘塔写作猫](https://xiezuocat.com) | 中文写作辅助 | 免费 / Pro ￥99/年 | 中文语法校对优秀 |
+| [ReadHandwriting](https://readhandwriting.com/) | 批量 10–100 页手写稿/扫描 PDF 转可编辑 Word (.docx) | 免费 1 页/天（免登录含导出）/ $9.90 买断 100 页 | 潦草字显式标注 `[unclear]` 防胡编，边缘存储 24 小时删除 |
 
 ## 🎨 图像生成
 
