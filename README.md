@@ -3,7 +3,7 @@
 > 猿来AI 精选 · 好用的亲自用过 · 热门项目持续追踪
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--22-orange)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--24-orange)
 
 **一只想让人人秒懂AI的猿，帮你筛选真正好用的 AI 工具。**
 
@@ -27,15 +27,15 @@
 
 ---
 
-## 🔥 最新收录（2026-12-22）
+## 🔥 最新收录（2026-12-24）
 
 | 项目 | 说明 | 今日新增 Star |
 |------|------|---------------|
-| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA 桌面 agent 实验工具包：隔离 VM + 沙箱，动作与审批留档 | +3,282 |
-| [google/GNM](https://github.com/google/GNM) | Google 参数化 3D 人体模型生态，Body 预览刚放出 | +2,300 |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 给 coding agent 的动效设计技能 v3：成片与可改源码 | +1,932 |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 本地 AI 语音工作台：646 种语言的克隆、配音与转写 | +1,582 |
-| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | 本地 AI 安全扫描器：独立 agent 复现并给 PoC | +1,088 |
+| [stablyai/orca](https://github.com/stablyai/orca) | 开源 agent 桌面工作台：自己的订阅跑一支 bot 舰队 | +3,007 |
+| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 桌面 agent 实验工具包：隔离 VM + 沙箱，审批留档 | +1,654 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 16.9 万★ 设计技能：194 条推理规则、80 种风格 | +1,267 |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | coding agent 控制面：桌面、网页、手机同一套会话 | +1,050 |
+| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 网站 → 带类型 API 客户端，抓 HAR 后由模型生成 | +851 |
 
 ---
 
@@ -157,9 +157,9 @@
 ## 📊 数据统计
 
 - **精选工具**: 69 款 + 最新趋势 5 个（本页）
-- **网页收录**: 249 个（含 192 个 GitHub 热门项目）
+- **网页收录**: 254 个（含 197 个 GitHub 热门项目）
 - **覆盖分类**: 16 大类
-- **数据更新**: 2026-12-22
+- **数据更新**: 2026-12-24
 
 ## 🤝 贡献指南
 
