@@ -3,7 +3,7 @@
 > 猿来AI 精选 · 好用的亲自用过 · 热门项目持续追踪
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--24-orange)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--25-orange)
 
 **一只想让人人秒懂AI的猿，帮你筛选真正好用的 AI 工具。**
 
@@ -27,7 +27,7 @@
 
 ---
 
-## 🔥 最新收录（2026-12-24）
+## 🔥 最新收录（2026-12-25）
 
 | 项目 | 说明 | 今日新增 Star |
 |------|------|---------------|
@@ -50,7 +50,9 @@
 | [DeepSeek](https://chat.deepseek.com) | 国产开源模型，性价比之王 | 免费 | 推理能力强，中文友好 |
 | [Kimi](https://kimi.moonshot.cn) | 月之暗面，超长文档分析 | 免费 | 长文本与资料整理效率高 |
 | [豆包](https://www.doubao.com) | 字节跳动出品 | 免费 | 中文理解好，功能全面 |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat, no sign-up; API with tools and reasoning | Free / Premium | Free S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1 |
 | [通义千问](https://tongyi.aliyun.com) | 阿里云大模型 | 免费 / 企业版付费 | 阿里生态联动，文档处理强 |
+
 
 ## ✍️ 写作与内容
 
@@ -156,10 +158,10 @@
 
 ## 📊 数据统计
 
-- **精选工具**: 69 款 + 最新趋势 5 个（本页）
+- **精选工具**: 70 款 + 最新趋势 5 个（本页）
 - **网页收录**: 254 个（含 197 个 GitHub 热门项目）
 - **覆盖分类**: 16 大类
-- **数据更新**: 2026-12-24
+- **数据更新**: 2026-12-25
 
 ## 🤝 贡献指南
 
