@@ -151,6 +151,7 @@
 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | CI 排障 Agent | 免费开源 | 读失败日志、追根因、给补丁 |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | 推理部署工具包 | 免费开源 | CPU/核显/NPU 都能跑 |
 | [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) | 让 agent 操作手机 | 免费开源 | iPhone 镜像 OCR / 安卓 adb |
+| [数卡星球 Shuka Planet](https://shukaplanet.com/) | AI 订阅比价（Plus/Claude/Gemini 逐店报价、质保分型） | 免费 | 样本量与更新时间披露，附开放数据与计算器 |
 
 ---
 
